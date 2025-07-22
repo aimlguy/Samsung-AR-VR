@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Samsung XR Overlay</string>
+    <string name="debug_overlay">Debug Overlay</string>
+    <string name="store_overlay">Store Overlay</string>
+    <string name="chat_overlay">Chat Overlay</string>
+    <string name="overlay_status">Overlay Status: %s</string>
+    <string name="openxr_initialized">OpenXR Initialized</string>
+    <string name="openxr_error">OpenXR Error</string>
+    <string name="overlay_active">Active</string>
+    <string name="overlay_inactive">Inactive</string>
+    <string name="start_overlay">Start Overlay</string>
+    <string name="stop_overlay">Stop Overlay</string>
+</resources> 

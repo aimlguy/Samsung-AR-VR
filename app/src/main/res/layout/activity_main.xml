@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/black">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textSize="24sp"
+        android:textColor="@color/xr_cyan"
+        android:textAlignment="center"
+        android:layout_marginBottom="32dp"
+        android:fontFamily="sans-serif-medium" />
+
+    <!-- Status Display -->
+    <TextView
+        android:id="@+id/status_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/openxr_initialized"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:background="@color/xr_cyan_dark"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Debug Overlay Button -->
+    <Button
+        android:id="@+id/debug_overlay_button"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/debug_overlay"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@color/overlay_debug"
+        android:layout_marginBottom="12dp"
+        android:elevation="4dp" />
+
+    <!-- Store Overlay Button -->
+    <Button
+        android:id="@+id/store_overlay_button"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/store_overlay"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@color/overlay_store"
+        android:layout_marginBottom="12dp"
+        android:elevation="4dp" />
+
+    <!-- Chat Overlay Button -->
+    <Button
+        android:id="@+id/chat_overlay_button"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/chat_overlay"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@color/overlay_chat"
+        android:layout_marginBottom="24dp"
+        android:elevation="4dp" />
+
+    <!-- OpenXR Info -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Powered by Monado OpenXR Runtime\nwith XR_EXTX_overlay extension"
+        android:textSize="12sp"
+        android:textColor="@color/xr_cyan"
+        android:textAlignment="center"
+        android:layout_marginTop="32dp"
+        android:alpha="0.8" />
+
+</LinearLayout> 

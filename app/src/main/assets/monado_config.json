@@ -1,0 +1,38 @@
+{
+  "runtime": {
+    "name": "Monado",
+    "version": "0.6.0",
+    "api_version": "1.0"
+  },
+  "tracking": {
+    "slam_enabled": true,
+    "hand_tracking": true,
+    "eye_tracking": false,
+    "face_tracking": false
+  },
+  "display": {
+    "distortion_correction": true,
+    "chromatic_aberration_correction": true,
+    "prediction_ms": 20
+  },
+  "input": {
+    "controllers": [
+      {
+        "type": "phone_controller",
+        "enabled": true,
+        "hand": "right"
+      },
+      {
+        "type": "hand_tracking",
+        "enabled": true,
+        "confidence_threshold": 0.7
+      }
+    ]
+  },
+  "samsung_overlay": {
+    "overlay_mode": "passthrough",
+    "composition_layers": 4,
+    "alpha_blending": true,
+    "depth_testing": true
+  }
+}

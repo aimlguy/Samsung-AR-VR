@@ -1,0 +1,5 @@
+rootProject.name = 'Samsung XR Overlay Demo'
+include ':app'
+include ':debug-overlay'
+include ':store-overlay' 
+include ':chat-overlay' 

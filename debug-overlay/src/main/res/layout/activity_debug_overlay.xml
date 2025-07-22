@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#001122"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔍 Debug Environment Overlay"
+        android:textSize="24sp"
+        android:textColor="#00FFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <TextView
+        android:id="@+id/status_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Debug Overlay: INACTIVE\nSession: IDLE\nFrames: Paused"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="#0066FF"
+        android:padding="16dp"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="monospace" />
+
+    <Button
+        android:id="@+id/toggle_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enable Debug"
+        android:textSize="18sp"
+        android:background="#00FF88"
+        android:textColor="#000000"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This overlay runs in a separate process and creates its own OpenXR session to display debug information on top of the main XR application."
+        android:textSize="14sp"
+        android:textColor="#CCCCCC"
+        android:textAlignment="center"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>

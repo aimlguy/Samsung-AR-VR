@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- OpenXR and AR permissions -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    
+    <!-- XR_EXTX_overlay extension features -->
+    <uses-feature 
+        android:name="android.hardware.camera.ar"
+        android:required="false" />
+    <uses-feature 
+        android:name="android.software.vr.mode"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Debug Overlay"
+        android:theme="@style/Theme.AppCompat.DayNight"
+        android:process=":debug_overlay">
+        
+        <!-- Separate process for debug overlay as per abstract requirements -->
+        <activity
+            android:name=".DebugOverlayActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- OpenXR overlay service -->
+        <service 
+            android:name=".DebugOverlayService"
+            android:exported="false"
+            android:process=":debug_overlay" />
+            
+    </application>
+
+</manifest>
