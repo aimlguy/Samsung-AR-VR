@@ -58,8 +58,8 @@ Each overlay can be:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/samsung-xr-overlay.git
-cd samsung-xr-overlay
+git clone https://github.com/aimlguy/Samsung-AR-VR.git
+cd Samsung-AR-VR
 ```
 
 ### 2. Open in Android Studio
