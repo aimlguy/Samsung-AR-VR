@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samsung AR/VR Apps Download</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .download-btn {
+            display: block;
+            background-color: #4285f4;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+            margin: 20px 0;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .instructions {
+            background-color: #f1f1f1;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        h1, h2 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Samsung AR/VR App Installation</h1>
+    
+    <div class="instructions">
+        <h2>Installation Instructions:</h2>
+        <ol>
+            <li>First, install the Monado OpenXR runtime</li>
+            <li>Then install the Samsung AR/VR app</li>
+            <li>If prompted, allow installation from unknown sources</li>
+            <li>Launch the Samsung app to test functionality</li>
+        </ol>
+    </div>
+    
+    <a href="./monado-openxr.apk" class="download-btn">1. Download Monado OpenXR Runtime</a>
+    <a href="./samsung-app.apk" class="download-btn">2. Download Samsung AR/VR App</a>
+    
+    <div class="instructions">
+        <h2>Troubleshooting:</h2>
+        <ul>
+            <li>If the app crashes, check logcat output</li>
+            <li>Ensure both APKs are installed in the correct order</li>
+            <li>The Monado runtime should be visible in Settings > Apps</li>
+        </ul>
+    </div>
+</body>
+</html>

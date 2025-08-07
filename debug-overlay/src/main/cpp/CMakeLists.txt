@@ -23,8 +23,7 @@ find_library(GLESv3-lib GLESv3)
 
 # Add the native library
 add_library(debug-overlay SHARED
-    debug_overlay_native.cpp
-    ../../../app/src/main/cpp/monado_stub.cpp
+    stub.cpp
 )
 
 # Link libraries

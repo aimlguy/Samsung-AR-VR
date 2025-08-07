@@ -63,7 +63,7 @@
         android:textSize="18sp"
         android:textColor="@color/white"
         android:background="@color/overlay_chat"
-        android:layout_marginBottom="24dp"
+        android:layout_marginBottom="12dp"
         android:elevation="4dp" />
 
     <!-- OpenXR Info -->
